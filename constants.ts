@@ -5,7 +5,7 @@ export const PROFILE_DATA: ProfileData = {
   name: "Kauan Alves",
   role: "Web Developer & AI Solutions",
   description: "Unindo Design e Inteligência Artificial para escalar seu negócio.",
-  avatarUrl: "/profile.jpg" 
+  avatarUrl: "/perfil.jpeg"
 };
 
 export const SOCIAL_LINKS: SocialLink[] = [
